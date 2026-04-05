@@ -4,6 +4,7 @@ public class Robot_Return_657 {
 	public static void main(String[] args) {
 		String str="UU";
 		boolean b = judgeCircle(str);
+		System.out.println(b);
 
 	}
 	public static boolean judgeCircle(String moves) {
